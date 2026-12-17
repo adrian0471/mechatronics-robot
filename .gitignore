@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.env
+*.log
+build/
+dist/
+nbproject/private/
+*.o
+*.elf
+*.hex
+*.map
+*.d
