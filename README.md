@@ -14,8 +14,6 @@ Our team had ten weeks to build a robot that could find a stationary opponent, f
 
 *Two views of our team’s CAD model. The hopper sits above the drive base and the indexer meters balls into the flywheel.* [View the underside](media/robot-below.png)
 
-The 39-second run is split into two silent clips. Download the MP4 files if the GitHub preview is unavailable.
-
 ## How the robot makes decisions
 
 A top-level service hands events to the active state machine. Each timer event carries an ID, so a sensor poll can run while a motor is turning. The indexer can stage a ball while the drivetrain follows the line.
