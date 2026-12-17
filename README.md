@@ -5,7 +5,16 @@ PIC32 / Uno32 · Embedded C · Analog electronics · Event-driven control
 
 Our team had ten weeks to build a robot that could find a stationary opponent, follow a boundary line and launch ping-pong balls through marked tower openings. I worked on the control firmware, analog signal conditioning and integration testing.
 
-[Control firmware](firmware/) · [Photos and video](media/)
+**[Robot demo · Part 1](media/robot-demo.mp4)** &nbsp; · &nbsp; **[Part 2](media/robot-run.mp4)** &nbsp; · &nbsp; [Firmware guide](firmware/) &nbsp; · &nbsp; [All media](media/)
+
+<p align="center">
+  <img src="media/robot-main.png" width="47%" alt="Team CAD model with the hopper above the frame and indexer at the side">
+  <img src="media/robot-rear.png" width="47%" alt="Rear of the robot model">
+</p>
+
+*Two views of our team’s CAD model. The hopper sits above the drive base and the indexer meters balls into the flywheel.* [View the underside](media/robot-below.png)
+
+The 39-second run is split into two silent clips. Download the MP4 files if the GitHub preview is unavailable.
 
 ## How the robot makes decisions
 
@@ -35,6 +44,13 @@ flowchart TD
 The banner sensor worked in isolation, but the robot sometimes drove past a tower after a collision. A serial trace showed the signal going low. An eight-second software holdoff in that revision suppressed the event. Testing the input separately from the state machine helped isolate the timing problem.
 
 The beacon detector had a different failure mode. A fixed threshold of 300 ADC counts rejected a sweep that peaked at 92. We changed the search to use the peak from the current sweep.
+
+<p align="center">
+  <img src="media/beacon-top.jpg" width="47%" alt="Component side of the infrared receiver">
+  <img src="media/beacon-bottom.jpg" width="47%" alt="Solder side of the infrared receiver">
+</p>
+
+*The two sides of the infrared detector board. The analog front end filters and amplifies the signal before the PIC32 samples it.*
 
 ## Verifying a shot
 
