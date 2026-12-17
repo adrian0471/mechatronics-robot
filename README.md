@@ -15,7 +15,7 @@ Our team had ten weeks to build a robot that could find a stationary opponent, f
 
 ## How the robot makes decisions
 
-A top-level service hands events to the active state machine. Each timer event carries an ID, so a sensor poll can run while a motor is turning. The indexer can stage a ball while the drivetrain follows the line.
+A top level service hands events to the active state machine. Each timer event carries an ID, so a sensor poll can run while a motor is turning. The indexer can stage a ball while the drivetrain follows the line.
 
 ```mermaid
 flowchart TD
