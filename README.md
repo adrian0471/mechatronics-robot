@@ -4,7 +4,7 @@
 
 Our team had ten weeks to build a robot that could find a stationary opponent, follow a boundary line and launch ping pong balls through marked tower openings. I worked on the software as well as integration testing.
 
-**[Robot demo · Part 1](media/robot-demo.mp4)** &nbsp; · &nbsp; **[Part 2](media/robot-run.mp4)** &nbsp; · &nbsp; [Firmware guide](firmware/) &nbsp; · &nbsp; [All media](media/)
+· &nbsp; [Firmware guide](firmware/) &nbsp;
 
 <p align="center">
   <img src="media/robot-main.png" width="47%" alt="Team CAD model with the hopper above the frame and indexer at the side">
