@@ -1,7 +1,3 @@
-# PIC32 firmware
-
-This folder is reserved for the reviewed C source and headers that belong to the final robot build. The software report describes revision 62f5a82. Keep experimental bench variants separate from the integrated firmware.
-
 | Component | Responsibility |
 | --- | --- |
 | RobotService | Dispatch events and coordinate navigation, recovery and shooting |
