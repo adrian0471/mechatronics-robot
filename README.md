@@ -1,7 +1,6 @@
 # Autonomous mechatronics robot
 
 **UC Santa Cruz · ECE 118 · Team 10 · Fall 2026**  
-PIC32 / Uno32 · Embedded C · Analog electronics · Event-driven control
 
 Our team had ten weeks to build a robot that could find a stationary opponent, follow a boundary line and launch ping pong balls through marked tower openings. I worked on the software as well as integration testing.
 
